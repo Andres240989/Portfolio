@@ -182,6 +182,47 @@ export default function Home() {
                 View Project →
               </a>
             </article>
+            <article className="rounded-2xl border border-zinc-200 p-6 transition hover:-translate-y-1 hover:shadow-lg">
+  <p className="text-sm font-medium text-zinc-500">
+    Business Analytics · Customer Analytics
+  </p>
+
+  <h3 className="mt-3 text-2xl font-semibold">
+    Customer Lifetime Value Analysis
+  </h3>
+
+  <p className="mt-4 leading-7 text-zinc-600">
+    Analyzing customer value, acquisition costs, and channel performance
+    to support data-driven marketing and customer retention strategies.
+  </p>
+
+  <div className="mt-5 flex flex-wrap gap-2">
+    <span className="rounded-full bg-zinc-100 px-3 py-1 text-sm">
+      Python
+    </span>
+
+    <span className="rounded-full bg-zinc-100 px-3 py-1 text-sm">
+      Pandas
+    </span>
+
+    <span className="rounded-full bg-zinc-100 px-3 py-1 text-sm">
+      Data Analysis
+    </span>
+
+    <span className="rounded-full bg-zinc-100 px-3 py-1 text-sm">
+      Customer Analytics
+    </span>
+  </div>
+
+  <a
+    href="https://github.com/Andres240989/customer-lifetime-value_analysis"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="mt-6 inline-block font-medium underline underline-offset-4"
+  >
+    View Project →
+  </a>
+</article>
 
           </div>
         </section>
